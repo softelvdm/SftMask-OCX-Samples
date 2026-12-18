@@ -1,0 +1,5 @@
+<Project>
+  <PropertyGroup>
+    <SftMaskOCXDir Condition="'$(SftMaskOCXDir)' == ''">$(MSBuildProgramFiles32)\Softelvdm\SftMask OCX 8.0</SftMaskOCXDir>
+  </PropertyGroup>
+</Project>
