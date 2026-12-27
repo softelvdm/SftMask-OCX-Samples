@@ -1,0 +1,10 @@
+#define IDR_MAINFRAME                   128
+#define IDD_MAIN                        101
+#define IDC_AMOUNT                      1001
+#define IDC_DATE                        1002
+#define IDC_PART                        1003
+#define IDC_HELPTEXT                    1020
+#define IDC_MOUSEMOVE                   1050
+#define IDC_CALCULATOR                  1051
+#define IDC_CLEAR                       1080
+#define IDC_EVENTS                      1100

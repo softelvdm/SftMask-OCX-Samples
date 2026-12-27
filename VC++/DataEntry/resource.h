@@ -1,0 +1,17 @@
+#define IDR_MAINFRAME                   128
+#define IDD_MAIN                        101
+#define IDC_NAME                        1001
+#define IDC_PHONE                       1002
+#define IDC_EMAIL                       1003
+#define IDC_CITY                        1004
+#define IDC_STATE                       1005
+#define IDC_ZIP                         1006
+#define IDC_SINCE                       1007
+#define IDC_CREDIT                      1008
+#define IDC_DISCOUNT                    1009
+#define IDC_MESSAGE                     1020
+#define IDC_NEW                         1080
+#define IDC_DELETE                      1081
+#define IDC_SAVE                        1082
+#define IDC_UNDO                        1083
+#define IDC_CUSTOMERS                   1100

@@ -21,10 +21,9 @@ C#, VB.NET and C++/MFC sample projects for **SftMask/OCX 8.0**, an ActiveX maske
 
 | Sample | C# | VB.NET | C++ | Shows |
 | --- | --- | --- | --- | --- |
-| Sample1 | [Visual Studio - CSharp/Sample1](Visual%20Studio%20-%20CSharp/Sample1) | [Visual Studio - VB.NET/Sample1](Visual%20Studio%20-%20VB.NET/Sample1) | [VC++/Sample1](VC++/Sample1) | Masked edit controls of several kinds |
-| Sample2 | [Visual Studio - CSharp/Sample2](Visual%20Studio%20-%20CSharp/Sample2) | [Visual Studio - VB.NET/Sample2](Visual%20Studio%20-%20VB.NET/Sample2) | [VC++/Sample2](VC++/Sample2) | Autocomplete |
-| Sample3 | [Visual Studio - CSharp/Sample3](Visual%20Studio%20-%20CSharp/Sample3) | [Visual Studio - VB.NET/Sample3](Visual%20Studio%20-%20VB.NET/Sample3) | [VC++/Sample3](VC++/Sample3) | Captions |
-| Sample4 | [Visual Studio - CSharp/Sample4](Visual%20Studio%20-%20CSharp/Sample4) | [Visual Studio - VB.NET/Sample4](Visual%20Studio%20-%20VB.NET/Sample4) | [VC++/Sample4](VC++/Sample4) | Input validation |
+| DemoSample | [Visual Studio - CSharp/DemoSample](Visual%20Studio%20-%20CSharp/DemoSample) | [Visual Studio - VB.NET/DemoSample](Visual%20Studio%20-%20VB.NET/DemoSample) | [VC++/DemoSample](VC++/DemoSample) | Fields for a phone number, a ZIP code, a date with the popup calendar, amounts with the popup calculator, an IP address, a serial number, a PIN code, a city with autocompletion and more, with options for editing and the look of the control |
+| EventViewer | [Visual Studio - CSharp/EventViewer](Visual%20Studio%20-%20CSharp/EventViewer) | [Visual Studio - VB.NET/EventViewer](Visual%20Studio%20-%20VB.NET/EventViewer) | [VC++/EventViewer](VC++/EventViewer) | The events of an amount, a date and a part number and their arguments, with `CustomValidation` refusing amounts over 10,000 |
+| DataEntry | [Visual Studio - CSharp/DataEntry](Visual%20Studio%20-%20CSharp/DataEntry) | [Visual Studio - VB.NET/DataEntry](Visual%20Studio%20-%20VB.NET/DataEntry) | [VC++/DataEntry](VC++/DataEntry) | A form for customer records with validation messages, autocompletion of the city and the state, and Undo and Save buttons that follow the changes |
 
 The documentation's [Samples](https://softelvdm.com/Documentation/SftMask%20OCX%208%200/Topic/g_samples) topic has a page for each sample.
 
